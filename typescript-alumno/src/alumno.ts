@@ -2,7 +2,7 @@ export class Alumno {
 	constructor(
 		public nombre: string,
 		public edad: number,
-        puclic legajo: number,
+		public legajo: number = 0,
 	) {}
 
 	esMayorDeEdad(): boolean {
